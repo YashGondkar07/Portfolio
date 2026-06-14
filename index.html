@@ -1,0 +1,1175 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description"
+    content="Yash Gondkar – Full Stack Developer & Computer Engineering Student. Building scalable web applications and solving real-world problems through technology." />
+  <meta name="keywords"
+    content="Yash Gondkar, Full Stack Developer, Computer Engineering, SAS, Data Analyst, Portfolio, Web Developer India" />
+  <meta name="author" content="Yash Gondkar" />
+  <meta property="og:title" content="Yash Gondkar | Full Stack Developer" />
+  <meta property="og:description"
+    content="Building scalable web applications and solving real-world problems through technology." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://yashgondkar.dev" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Yash Gondkar | Full Stack Developer" />
+  <meta name="twitter:description"
+    content="Building scalable web applications and solving real-world problems through technology." />
+  <title>Yash Gondkar | Full Stack Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Outfit:wght@300;400;500;600;700;800;900&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+
+  <!-- Loading Screen -->
+  <div id="loader" class="loader">
+    <div class="loader-content">
+      <div class="loader-logo">YVG</div>
+      <div class="loader-bar">
+        <div class="loader-progress"></div>
+      </div>
+      <span class="loader-text">Initializing...</span>
+    </div>
+  </div>
+
+  <!-- Particle Background -->
+  <canvas id="particles-canvas"></canvas>
+
+  <!-- Navigation -->
+  <nav id="navbar" class="navbar" role="navigation" aria-label="Main navigation">
+    <div class="nav-container">
+      <a href="#hero" class="nav-logo" aria-label="Yash Gondkar Home">
+        <span class="logo-text">YVG</span>
+      </a>
+      <ul class="nav-links" id="nav-links" role="list">
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#experience" class="nav-link">Experience</a></li>
+        <li><a href="#github-stats" class="nav-link">GitHub</a></li>
+        <li><a href="#testimonials" class="nav-link">Testimonials</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button id="theme-toggle" class="theme-toggle" aria-label="Toggle dark/light mode" title="Toggle theme">
+          <i class="fas fa-moon" id="theme-icon"></i>
+        </button>
+        <a href="#contact" class="btn btn-primary btn-sm nav-cta">Hire Me</a>
+        <button class="hamburger" id="hamburger" aria-label="Toggle mobile menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Mobile Menu Overlay -->
+  <div class="mobile-overlay" id="mobile-overlay"></div>
+  <div class="mobile-menu" id="mobile-menu" aria-hidden="true">
+    <button class="mobile-close" id="mobile-close" aria-label="Close mobile menu"><i class="fas fa-times"></i></button>
+    <ul class="mobile-nav-links">
+      <li><a href="#about" class="mobile-nav-link">About</a></li>
+      <li><a href="#skills" class="mobile-nav-link">Skills</a></li>
+      <li><a href="#projects" class="mobile-nav-link">Projects</a></li>
+      <li><a href="#experience" class="mobile-nav-link">Experience</a></li>
+      <li><a href="#github-stats" class="mobile-nav-link">GitHub</a></li>
+      <li><a href="#testimonials" class="mobile-nav-link">Testimonials</a></li>
+      <li><a href="#contact" class="mobile-nav-link">Contact</a></li>
+    </ul>
+  </div>
+
+  <main>
+    <!-- ===== HERO SECTION ===== -->
+    <section id="hero" class="hero" aria-label="Hero introduction">
+      <div class="hero-content">
+        <div class="hero-text">
+          <div class="hero-badge reveal-up">
+            <span class="badge-dot"></span>
+            <span>Available for opportunities</span>
+          </div>
+          <h1 class="hero-name reveal-up">
+            Hi, I'm <span class="gradient-text">Yash Vijay Gondkar</span>
+          </h1>
+          <div class="hero-title reveal-up">
+            <span class="static-text">I'm a </span>
+            <span class="typing-text" id="typing-text"></span>
+            <span class="cursor">|</span>
+          </div>
+          <p class="hero-tagline reveal-up">
+            Building scalable web applications and solving real-world problems through technology.
+          </p>
+          <div class="hero-stats reveal-up">
+            <div class="stat-item">
+              <span class="stat-number" data-target="10">0</span><span class="stat-plus">+</span>
+              <span class="stat-label">Projects</span>
+            </div>
+            <div class="stat-divider"></div>
+            <div class="stat-item">
+              <span class="stat-number" data-target="5">0</span><span class="stat-plus">+</span>
+              <span class="stat-label">Technologies</span>
+            </div>
+            <div class="stat-divider"></div>
+            <div class="stat-item">
+              <span class="stat-number" data-target="500">0</span><span class="stat-plus">+</span>
+              <span class="stat-label">GitHub Contributions</span>
+            </div>
+          </div>
+          <div class="hero-cta reveal-up">
+            <a href="https://github.com/YashGondkar07/EliteEngineers" class="btn btn-primary" id="view-projects-btn">
+              <i class="fas fa-rocket"></i> View Projects
+            </a>
+            <a href="Yash Resume (4).pdf" class="btn btn-outline" download id="resume-btn">
+              <i class="fas fa-download"></i> Download Resume
+            </a>
+            <a href="yashgondkar0707@gmail.com" class="btn btn-ghost" id="contact-hero-btn">
+              <i class="fas fa-envelope"></i> Contact Me
+            </a>
+          </div>
+          <div class="hero-socials reveal-up">
+            <a href="https://github.com/YashGondkar07" target="_blank" rel="noopener noreferrer" class="social-link"
+              aria-label="GitHub" title="GitHub">
+              <i class="fab fa-github"></i>
+            </a>
+            <a href="https://www.linkedin.com/in/yash-gondkar777/?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base%3Brb2dIGIOT4%2Bl6h3jGgRm3w%3D%3D"
+              target="_blank" rel="noopener noreferrer" class="social-link" aria-label="LinkedIn" title="LinkedIn">
+              <i class="fab fa-linkedin-in"></i>
+            </a>
+            <a href="mailto:yashgondkar0707@gmail.com" class="social-link" aria-label="Email" title="Email">
+              <i class="fas fa-envelope"></i>
+            </a>
+            <a href="https://twitter.com/yashgondkar" target="_blank" rel="noopener noreferrer" class="social-link"
+              aria-label="Twitter" title="Twitter">
+              <i class="fab fa-twitter"></i>
+            </a>
+          </div>
+        </div>
+        <div class="hero-visual reveal-right">
+          <div class="profile-wrapper">
+            <div class="profile-ring"></div>
+            <div class="profile-ring-2"></div>
+            <div class="profile-image-container">
+              <img src="images/Profile.jpeg" id="profile-img" alt="Yash Gondkar profile photo" class="profile-photo" />
+            </div>
+            <div class="floating-card card-1">
+              <i class="fas fa-code"></i>
+              <span>Full Stack Developer</span>
+            </div>
+            <div class="floating-card card-2">
+              <i class="fas fa-brain"></i>
+              <span>AI Enthusiast</span>
+            </div>
+            <div class="floating-card card-3">
+              <i class="fas fa-cloud"></i>
+              <span>Data Analyst</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="scroll-indicator" aria-hidden="true">
+        <span>Scroll Down</span>
+        <div class="scroll-mouse">
+          <div class="scroll-wheel"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== ABOUT SECTION ===== -->
+    <section id="about" class="section about-section" aria-label="About me">
+      <div class="container">
+        <div class="section-header reveal-up">
+          <span class="section-tag">Who I Am</span>
+          <h2 class="section-title">About <span class="gradient-text">Me</span></h2>
+          <p class="section-subtitle">A passionate developer crafting digital experiences</p>
+        </div>
+        <div class="about-grid">
+          <div class="about-text reveal-left">
+            <h3>Passionate about <span class="gradient-text">building things</span> that matter</h3>
+            <p>
+              I'm a Computer Engineering student with a deep passion for Data Analysis, Full Stack Development,
+              Artificial
+              Intelligence, Cloud Computing, and Software Engineering. I thrive on solving complex problems and turning
+              creative ideas into reality through clean, efficient code.
+            </p>
+            <p>
+              My journey in technology started with curiosity and has evolved into a relentless pursuit of excellence. I
+              believe that great software isn't just about writing code — it's about creating experiences that make a
+              real difference in people's lives.
+            </p>
+            <div class="about-traits">
+              <div class="trait">
+                <i class="fas fa-lightbulb"></i>
+                <div>
+                  <strong>Problem Solver</strong>
+                  <span>Analytical thinking meets creative solutions</span>
+                </div>
+              </div>
+              <div class="trait">
+                <i class="fas fa-users"></i>
+                <div>
+                  <strong>Team Player</strong>
+                  <span>Collaborative approach to every project</span>
+                </div>
+              </div>
+              <div class="trait">
+                <i class="fas fa-graduation-cap"></i>
+                <div>
+                  <strong>Quick Learner</strong>
+                  <span>Adapting to new technologies rapidly</span>
+                </div>
+              </div>
+              <div class="trait">
+                <i class="fas fa-rocket"></i>
+                <div>
+                  <strong>Innovation Driven</strong>
+                  <span>Always exploring cutting-edge solutions</span>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="about-timeline reveal-right">
+            <h3 class="timeline-title">Education <span class="gradient-text">Timeline</span></h3>
+            <div class="timeline">
+              <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                  <span class="timeline-year">2023 – Present</span>
+                  <h4>B.E. in Computer Engineering</h4>
+                  <p class="timeline-institution"><i class="fas fa-university"></i> Currently pursuing undergraduate
+                    degree</p>
+                  <p class="timeline-desc">Specializing in Full Stack Development, Data Analysis, Algorithms, AI/ML,
+                    and Cloud Computing. Maintaining strong academic performance while working on real-world projects.
+                  </p>
+                  <div class="timeline-tags">
+                    <span>CGPA: 7.5+</span>
+                    <span>Third Year</span>
+                  </div>
+                </div>
+              </div>
+              <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                  <span class="timeline-year">2022 – 2023</span>
+                  <h4>Higher Secondary Certificate (HSC)</h4>
+                  <p class="timeline-institution"><i class="fas fa-school"></i> Science Stream (PCM + CS)</p>
+                  <p class="timeline-desc">Completed 12th grade with distinction in Mathematics and Computer Science,
+                    building a strong foundation for engineering.</p>
+                  <div class="timeline-tags">
+                    <span>57%+</span>
+                    <span>Science Stream</span>
+                  </div>
+                </div>
+              </div>
+              <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                  <span class="timeline-year">2021</span>
+                  <h4>Secondary School Certificate (SSC)</h4>
+                  <p class="timeline-institution"><i class="fas fa-school"></i> Maharashtra State Board</p>
+                  <p class="timeline-desc">Completed 10th grade with outstanding results, demonstrating academic
+                    excellence from early on.</p>
+                  <div class="timeline-tags">
+                    <span>70%+</span>
+                    <span>State Board</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== SKILLS SECTION ===== -->
+    <section id="skills" class="section skills-section" aria-label="Technical skills">
+      <div class="container">
+        <div class="section-header reveal-up">
+          <span class="section-tag">What I Know</span>
+          <h2 class="section-title">Technical <span class="gradient-text">Skills</span></h2>
+          <p class="section-subtitle">Technologies I work with to build amazing products</p>
+        </div>
+        <div class="skills-filter reveal-up">
+          <button class="filter-btn active" data-filter="all">All</button>
+          <button class="filter-btn" data-filter="frontend">Frontend</button>
+          <button class="filter-btn" data-filter="backend">Backend</button>
+          <button class="filter-btn" data-filter="database">Database</button>
+          <button class="filter-btn" data-filter="programming">Programming</button>
+          <button class="filter-btn" data-filter="other">Other</button>
+        </div>
+        <div class="skills-grid" id="skills-grid">
+          <!-- Frontend -->
+          <div class="skill-card reveal-up" data-category="frontend">
+            <div class="skill-icon html"><i class="fab fa-html5"></i></div>
+            <span class="skill-name">HTML5</span>
+            <div class="skill-bar">
+              <div class="skill-progress" data-width="95"></div>
+            </div>
+            <span class="skill-percent">95%</span>
+          </div>
+          <div class="skill-card reveal-up" data-category="frontend">
+            <div class="skill-icon css"><i class="fab fa-css3-alt"></i></div>
+            <span class="skill-name">CSS3</span>
+            <div class="skill-bar">
+              <div class="skill-progress" data-width="90"></div>
+            </div>
+            <span class="skill-percent">90%</span>
+          </div>
+          <div class="skill-card reveal-up" data-category="frontend">
+            <div class="skill-icon js"><i class="fab fa-js-square"></i></div>
+            <span class="skill-name">JavaScript</span>
+            <div class="skill-bar">
+              <div class="skill-progress" data-width="85"></div>
+            </div>
+            <span class="skill-percent">85%</span>
+          </div>
+          <div class="skill-card reveal-up" data-category="frontend">
+            <div class="skill-icon react"><i class="fab fa-react"></i></div>
+            <span class="skill-name">React.js</span>
+            <div class="skill-bar">
+              <div class="skill-progress" data-width="82"></div>
+            </div>
+            <span class="skill-percent">82%</span>
+          </div>
+          <div class="skill-card reveal-up" data-category="frontend">
+            <div class="skill-icon tailwind"><i class="fas fa-wind"></i></div>
+            <span class="skill-name">Tailwind CSS</span>
+            <div class="skill-bar">
+              <div class="skill-progress" data-width="88"></div>
+            </div>
+            <span class="skill-percent">88%</span>
+          </div>
+          <!-- Backend -->
+          <div class="skill-card reveal-up" data-category="backend">
+            <div class="skill-icon node"><i class="fab fa-node-js"></i></div>
+            <span class="skill-name">Node.js</span>
+            <div class="skill-bar">
+              <div class="skill-progress" data-width="80"></div>
+            </div>
+            <span class="skill-percent">80%</span>
+          </div>
+          <div class="skill-card reveal-up" data-category="backend">
+            <div class="skill-icon express"><i class="fas fa-server"></i></div>
+            <span class="skill-name">Express.js</span>
+            <div class="skill-bar">
+              <div class="skill-progress" data-width="78"></div>
+            </div>
+            <span class="skill-percent">78%</span>
+          </div>
+          <div class="skill-card reveal-up" data-category="backend">
+            <div class="skill-icon php"><i class="fab fa-php"></i></div>
+            <span class="skill-name">PHP</span>
+            <div class="skill-bar">
+              <div class="skill-progress" data-width="72"></div>
+            </div>
+            <span class="skill-percent">72%</span>
+          </div>
+          <!-- Database -->
+          <div class="skill-card reveal-up" data-category="database">
+            <div class="skill-icon mysql"><i class="fas fa-database"></i></div>
+            <span class="skill-name">MySQL</span>
+            <div class="skill-bar">
+              <div class="skill-progress" data-width="80"></div>
+            </div>
+            <span class="skill-percent">80%</span>
+          </div>
+          <div class="skill-card reveal-up" data-category="database">
+            <div class="skill-icon mongo"><i class="fas fa-leaf"></i></div>
+            <span class="skill-name">MongoDB</span>
+            <div class="skill-bar">
+              <div class="skill-progress" data-width="75"></div>
+            </div>
+            <span class="skill-percent">75%</span>
+          </div>
+          <!-- Programming -->
+          <div class="skill-card reveal-up" data-category="programming">
+            <div class="skill-icon java"><i class="fab fa-java"></i></div>
+            <span class="skill-name">Java</span>
+            <div class="skill-bar">
+              <div class="skill-progress" data-width="83"></div>
+            </div>
+            <span class="skill-percent">83%</span>
+          </div>
+          <div class="skill-card reveal-up" data-category="programming">
+            <div class="skill-icon python"><i class="fab fa-python"></i></div>
+            <span class="skill-name">Python</span>
+            <div class="skill-bar">
+              <div class="skill-progress" data-width="80"></div>
+            </div>
+            <span class="skill-percent">80%</span>
+          </div>
+          <div class="skill-card reveal-up" data-category="programming">
+            <div class="skill-icon cpp"><i class="fas fa-code"></i></div>
+            <span class="skill-name">C++</span>
+            <div class="skill-bar">
+              <div class="skill-progress" data-width="75"></div>
+            </div>
+            <span class="skill-percent">75%</span>
+          </div>
+          <div class="skill-card reveal-up" data-category="programming">
+            <div class="skill-icon csharp"><i class="fas fa-hashtag"></i></div>
+            <span class="skill-name">C#</span>
+            <div class="skill-bar">
+              <div class="skill-progress" data-width="68"></div>
+            </div>
+            <span class="skill-percent">68%</span>
+          </div>
+          <!-- Other -->
+          <div class="skill-card reveal-up" data-category="other">
+            <div class="skill-icon git"><i class="fab fa-git-alt"></i></div>
+            <span class="skill-name">Git</span>
+            <div class="skill-bar">
+              <div class="skill-progress" data-width="88"></div>
+            </div>
+            <span class="skill-percent">88%</span>
+          </div>
+          <div class="skill-card reveal-up" data-category="other">
+            <div class="skill-icon github"><i class="fab fa-github"></i></div>
+            <span class="skill-name">GitHub</span>
+            <div class="skill-bar">
+              <div class="skill-progress" data-width="90"></div>
+            </div>
+            <span class="skill-percent">90%</span>
+          </div>
+          <div class="skill-card reveal-up" data-category="other">
+            <div class="skill-icon api"><i class="fas fa-plug"></i></div>
+            <span class="skill-name">REST APIs</span>
+            <div class="skill-bar">
+              <div class="skill-progress" data-width="82"></div>
+            </div>
+            <span class="skill-percent">82%</span>
+          </div>
+          <div class="skill-card reveal-up" data-category="other">
+            <div class="skill-icon ai"><i class="fas fa-brain"></i></div>
+            <span class="skill-name">AI/ML Basics</span>
+            <div class="skill-bar">
+              <div class="skill-progress" data-width="65"></div>
+            </div>
+            <span class="skill-percent">65%</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== PROJECTS SECTION ===== -->
+    <section id="projects" class="section projects-section" aria-label="Projects">
+      <div class="container">
+        <div class="section-header reveal-up">
+          <span class="section-tag">What I've Built</span>
+          <h2 class="section-title">Featured <span class="gradient-text">Projects</span></h2>
+          <p class="section-subtitle">Real-world applications that solve real problems</p>
+        </div>
+        <div class="project-filters reveal-up">
+          <button class="filter-btn active" data-project-filter="all">All Projects</button>
+          <button class="filter-btn" data-project-filter="React">React</button>
+          <button class="filter-btn" data-project-filter="Node.js">Node.js</button>
+          <button class="filter-btn" data-project-filter="Python">Python</button>
+          <button class="filter-btn" data-project-filter="PHP">PHP</button>
+        </div>
+        <div class="projects-grid" id="projects-grid">
+          <article class="project-card reveal-up featured-project" data-techs="React,Node.js,MongoDB,Tailwind CSS"
+            aria-label="Elite Engineering project">
+            <div class="project-image-area">
+              <div class="project-icon-bg">
+                <i class="fas fa-graduation-cap"></i>
+              </div>
+              <div class="project-overlay">
+                <a href="https://github.com/YashGondkar07/EliteEngineers" target="_blank" rel="noopener noreferrer"
+                  class="overlay-btn" aria-label="View Elite Engineering on GitHub">
+                  <i class="fab fa-github"></i>
+                </a>
+                <a href="https://yashgondkarss.netlify.app/" class="overlay-btn"
+                  aria-label="View Elite Engineering live demo">
+                  <i class="fas fa-external-link-alt"></i>
+                </a>
+              </div>
+              <span class="project-badge">⭐ Featured</span>
+            </div>
+            <div class="project-content">
+              <h3 class="project-title">Smart Shetkari Website</h3>
+              <p class="project-description">
+                Passionate Full-Stack Developer and Engineering Student skilled in building modern, responsive, and
+                user-friendly web applications. Experienced in frontend and backend development using JavaScript, React,
+                Node.js, and related technologies. Dedicated to creating innovative digital solutions, solving
+                real-world problems, and continuously expanding technical expertise through projects and learning.
+              </p>
+              <div class="project-tech-stack">
+                <span class="tech-tag">HTML</span>
+                <span class="tech-tag">CSS</span>
+                <span class="tech-tag">Javascript</span>
+                <span class="tech-tag">API</span>
+              </div>
+              <div class="project-links">
+                <a href="https://github.com/yashgondkar/elite-engineering" target="_blank" rel="noopener noreferrer"
+                  class="project-btn">
+                  <i class="fab fa-github"></i> GitHub
+                </a>
+                <a href="https://yashgondkarss.netlify.app/" class="project-btn project-btn-primary">
+                  <i class="fas fa-external-link-alt"></i> Live Demo
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card reveal-up" data-techs="Python,AI APIs,React"
+            aria-label="AI Study Assistant project">
+            <div class="project-image-area">
+              <div class="project-icon-bg ai-bg">
+                <i class="fas fa-robot"></i>
+              </div>
+              <div class="project-overlay">
+                <a href="https://github.com/yashgondkar/ai-study-assistant" target="_blank" rel="noopener noreferrer"
+                  class="overlay-btn" aria-label="View AI Study Assistant on GitHub">
+                  <i class="fab fa-github"></i>
+                </a>
+                <a href="#" class="overlay-btn" aria-label="View AI Study Assistant live demo">
+                  <i class="fas fa-external-link-alt"></i>
+                </a>
+              </div>
+            </div>
+            <div class="project-content">
+              <h3 class="project-title">AI Study Assistant</h3>
+              <p class="project-description">
+                AI-powered academic assistant that helps students understand concepts, generate notes, and prepare for
+                examinations using advanced language models and intelligent study planning.
+              </p>
+              <div class="project-tech-stack">
+                <span class="tech-tag">Python</span>
+                <span class="tech-tag">AI APIs</span>
+                <span class="tech-tag">React</span>
+              </div>
+              <div class="project-links">
+                <a href="https://github.com/yashgondkar/ai-study-assistant" target="_blank" rel="noopener noreferrer"
+                  class="project-btn">
+                  <i class="fab fa-github"></i> GitHub
+                </a>
+                <a href="#" class="project-btn project-btn-primary">
+                  <i class="fas fa-external-link-alt"></i> Live Demo
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card reveal-up" data-techs="PHP,MySQL,Bootstrap"
+            aria-label="Student Management System project">
+            <div class="project-image-area">
+              <div class="project-icon-bg php-bg">
+                <i class="fas fa-users-cog"></i>
+              </div>
+              <div class="project-overlay">
+                <a href="https://github.com/yashgondkar/student-management" target="_blank" rel="noopener noreferrer"
+                  class="overlay-btn" aria-label="View Student Management System on GitHub">
+                  <i class="fab fa-github"></i>
+                </a>
+                <a href="#" class="overlay-btn" aria-label="View Student Management System live demo">
+                  <i class="fas fa-external-link-alt"></i>
+                </a>
+              </div>
+            </div>
+            <div class="project-content">
+              <h3 class="project-title">Student Management System</h3>
+              <p class="project-description">
+                Comprehensive web application for managing student records, attendance tracking, and academic
+                performance monitoring with a powerful admin dashboard.
+              </p>
+              <div class="project-tech-stack">
+                <span class="tech-tag">PHP</span>
+                <span class="tech-tag">MySQL</span>
+                <span class="tech-tag">Bootstrap</span>
+              </div>
+              <div class="project-links">
+                <a href="https://github.com/yashgondkar/student-management" target="_blank" rel="noopener noreferrer"
+                  class="project-btn">
+                  <i class="fab fa-github"></i> GitHub
+                </a>
+                <a href="#" class="project-btn project-btn-primary">
+                  <i class="fas fa-external-link-alt"></i> Live Demo
+                </a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== EXPERIENCE SECTION ===== -->
+    <section id="experience" class="section experience-section" aria-label="Experience and certifications">
+      <div class="container">
+        <div class="section-header reveal-up">
+          <span class="section-tag">My Journey</span>
+          <h2 class="section-title">Experience & <span class="gradient-text">Certifications</span></h2>
+          <p class="section-subtitle">Building expertise through hands-on experience</p>
+        </div>
+        <div class="experience-grid">
+          <div class="exp-column reveal-left">
+            <h3 class="exp-column-title"><i class="fas fa-briefcase"></i> Work Experience</h3>
+            <div class="exp-timeline">
+              <div class="exp-item cert-card" role="button" tabindex="0"
+                aria-label="View CodeAlpha Internship Certificate" data-cert-title="Data Analytics Internship"
+                data-cert-issuer="CodeAlpha" data-cert-year="2026" data-cert-img="images/Internship certificate.png">
+                <div class="exp-dot"><i class="fas fa-code"></i></div>
+                <div class="exp-content">
+                  <div class="exp-header">
+                    <div>
+                      <h4>Data Analytics Intern</h4>
+                      <p class="exp-company"><i class="fas fa-building"></i> CodeAlpha (Remote)</p>
+                    </div>
+                    <div class="exp-header-right">
+                      <span class="exp-date">2026</span>
+                      <span class="cert-view-hint exp-cert-hint"><i class="fas fa-eye"></i> View Certificate</span>
+                    </div>
+                  </div>
+                  <ul class="exp-duties">
+                    <li>Collected, cleaned, and organized large datasets from multiple sources to ensure data accuracy
+                      and consistency.</li>
+                    <li>Performed data analysis using Excel, SQL, and Python to identify trends, patterns, and business
+                      insights.</li>
+                    <li>Generated weekly and monthly performance reports to track key business metrics.</li>
+                    <li>Conducted data validation and quality checks to improve reliability and reduce errors.</li>
+                  </ul>
+                  <div class="exp-tags">
+                    <span>Python</span><span>MySQL</span><span>Matplotlib</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="exp-item">
+                <div class="exp-dot"><i class="fas fa-laptop-code"></i></div>
+                <div class="exp-content">
+                  <div class="exp-header">
+                    <div>
+                      <h4>Web Development Intern</h4>
+                      <p class="exp-company"><i class="fas fa-building"></i> Digital Agency</p>
+                    </div>
+                    <span class="exp-date">2023</span>
+                  </div>
+                  <ul class="exp-duties">
+                    <li>Developed responsive websites for 5+ clients</li>
+                    <li>Implemented modern UI/UX designs using HTML, CSS, JS</li>
+                    <li>Maintained and updated existing PHP/MySQL applications</li>
+                  </ul>
+                  <div class="exp-tags">
+                    <span>PHP</span><span>MySQL</span><span>JavaScript</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="exp-column reveal-right">
+            <h3 class="exp-column-title"><i class="fas fa-certificate"></i> Certifications</h3>
+            <div class="certs-grid">
+
+              <div class="cert-card" role="button" tabindex="0" aria-label="View Python certificate"
+                data-cert-title="Python Programming" data-cert-issuer="Geeks For Geeks" data-cert-year="2025"
+                data-cert-id="cert-1" data-cert-img="images/python certificate.png">
+                <div class="cert-icon"><i class="fab fa-python"></i></div>
+                <div class="cert-info">
+                  <h4>Python Programming</h4>
+                  <p>Geeks For Geeks</p>
+                  <span class="cert-year">2025</span>
+                </div>
+                <div class="cert-actions">
+                  <div class="cert-badge verified"><i class="fas fa-check-circle"></i></div>
+                  <span class="cert-view-hint"><i class="fas fa-eye"></i></span>
+                </div>
+              </div>
+
+              <div class="cert-card" role="button" tabindex="0" aria-label="View Power BI certificate"
+                data-cert-title="Power BI Micro Course" data-cert-issuer="SkillCourse" data-cert-year="2026"
+                data-cert-id="cert-2" data-cert-img="images/Power BI Certificate.png">
+                <div class="cert-icon react-icon"><i class="fas fa-chart-bar"></i></div>
+                <div class="cert-info">
+                  <h4>Power BI Micro Course</h4>
+                  <p>SkillCourse</p>
+                  <span class="cert-year">2026</span>
+                </div>
+                <div class="cert-actions">
+                  <div class="cert-badge verified"><i class="fas fa-check-circle"></i></div>
+                  <span class="cert-view-hint"><i class="fas fa-eye"></i></span>
+                </div>
+              </div>
+
+              <div class="cert-card" role="button" tabindex="0" aria-label="View Master Class in AI certificate"
+                data-cert-title="Master Class in AI" data-cert-issuer="Pantech AI" data-cert-year="2025"
+                data-cert-id="cert-3" data-cert-img="images/AI master class.png">
+                <div class="cert-icon python-icon"><i class="fas fa-brain"></i></div>
+                <div class="cert-info">
+                  <h4>Master Class in AI</h4>
+                  <p>Pantech AI</p>
+                  <span class="cert-year">2025</span>
+                </div>
+                <div class="cert-actions">
+                  <div class="cert-badge verified"><i class="fas fa-check-circle"></i></div>
+                  <span class="cert-view-hint"><i class="fas fa-eye"></i></span>
+                </div>
+              </div>
+
+              <div class="cert-card" role="button" tabindex="0" aria-label="View MySQL Bootcamp certificate"
+                data-cert-title="MySQL Bootcamp" data-cert-issuer="Lets Upgrade" data-cert-year="2026"
+                data-cert-id="cert-4" data-cert-img="images/MYSQL Bootcamp.png">
+                <div class="cert-icon js-icon"><i class="fas fa-database"></i></div>
+                <div class="cert-info">
+                  <h4>MySQL Bootcamp</h4>
+                  <p>Lets Upgrade</p>
+                  <span class="cert-year">2026</span>
+                </div>
+                <div class="cert-actions">
+                  <div class="cert-badge verified"><i class="fas fa-check-circle"></i></div>
+                  <span class="cert-view-hint"><i class="fas fa-eye"></i></span>
+                </div>
+              </div>
+
+              <div class="cert-card" role="button" tabindex="0" aria-label="View C++ Programming certificate"
+                data-cert-title="C++ Programming" data-cert-issuer="Saylor Academy" data-cert-year="2025"
+                data-cert-id="cert-5" data-cert-img="images/C++ programming.png">
+                <div class="cert-icon google-icon"><i class="fas fa-code"></i></div>
+                <div class="cert-info">
+                  <h4>C++ Programming</h4>
+                  <p>Saylor Academy</p>
+                  <span class="cert-year">2025</span>
+                </div>
+                <div class="cert-actions">
+                  <div class="cert-badge verified"><i class="fas fa-check-circle"></i></div>
+                  <span class="cert-view-hint"><i class="fas fa-eye"></i></span>
+                </div>
+              </div>
+
+              <div class="cert-card" role="button" tabindex="0" aria-label="View Certificate of Publication"
+                data-cert-title="Certificate of Publication" data-cert-issuer="IJARCCE" data-cert-year="2025"
+                data-cert-id="cert-6" data-cert-img="images/Publication Certificate.png">
+                <div class="cert-icon node-icon"><i class="fas fa-file-alt"></i></div>
+                <div class="cert-info">
+                  <h4>Certificate of Publication</h4>
+                  <p>IJARCCE</p>
+                  <span class="cert-year">2025</span>
+                </div>
+                <div class="cert-actions">
+                  <div class="cert-badge verified"><i class="fas fa-check-circle"></i></div>
+                  <span class="cert-view-hint"><i class="fas fa-eye"></i></span>
+                </div>
+              </div>
+
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== ACHIEVEMENTS SECTION ===== -->
+    <section id="achievements" class="section achievements-section" aria-label="Achievements">
+      <div class="container">
+        <div class="section-header reveal-up">
+          <span class="section-tag">Recognition</span>
+          <h2 class="section-title">Achievements & <span class="gradient-text">Awards</span></h2>
+          <p class="section-subtitle">Milestones that define my journey</p>
+        </div>
+        <div class="achievements-grid">
+          <div class="achievement-card reveal-up">
+            <div class="achievement-icon"><i class="fas fa-trophy"></i></div>
+            <h3>Hackathon Participation</h3>
+            <p>Participated in multiple college-level and state-level hackathons, developing innovative solutions
+              under time pressure.</p>
+            <div class="achievement-year">2026</div>
+          </div>
+          <div class="achievement-card reveal-up">
+            <div class="achievement-icon"><i class="fas fa-medal"></i></div>
+            <h3>Academic Excellence</h3>
+            <p>Consistently maintained CGPA above 7.5, recognizing outstanding performance in core Computer Engineering
+              subjects.</p>
+            <div class="achievement-year">2023–Present</div>
+          </div>
+          <div class="achievement-card reveal-up">
+            <div class="achievement-icon"><i class="fas fa-code-branch"></i></div>
+            <h3>Open Source Contributor</h3>
+            <p>Active contributor to open source projects with 500+ GitHub contributions, collaborating with global
+              developer communities.</p>
+            <div class="achievement-year">Ongoing</div>
+          </div>
+          <div class="achievement-card reveal-up">
+            <div class="achievement-icon"><i class="fas fa-star"></i></div>
+            <h3>Best Project Award</h3>
+            <p>Received Best Project award for Elite Engineering platform at the department-level project exhibition.
+            </p>
+            <div class="achievement-year">2024</div>
+          </div>
+          <div class="achievement-card reveal-up">
+            <div class="achievement-icon"><i class="fas fa-puzzle-piece"></i></div>
+            <h3>Problem Solving</h3>
+            <p>Solved 200+ problems on competitive programming platforms including LeetCode, HackerRank, and CodeChef.
+            </p>
+            <div class="achievement-year">Ongoing</div>
+          </div>
+          <div class="achievement-card reveal-up">
+            <div class="achievement-icon"><i class="fas fa-certificate"></i></div>
+            <h3>6+ Certifications</h3>
+            <p>Earned industry-recognized certifications from Geeks For Geeks, Skillcourse, IBM, AWS and other leading
+              technology
+              companies.</p>
+            <div class="achievement-year">2025–2026</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== GITHUB STATS SECTION ===== -->
+    <section id="github-stats" class="section github-section" aria-label="GitHub statistics">
+      <div class="container">
+
+        <!-- Section Header -->
+        <div class="section-header reveal-up">
+          <span class="section-tag">Open Source &amp; Activity</span>
+          <h2 class="section-title">GitHub <span class="gradient-text">Statistics</span></h2>
+          <p class="section-subtitle">A snapshot of my coding activity, contributions &amp; open-source presence</p>
+        </div>
+
+        <!-- Profile Bio Banner -->
+        <div class="gh-bio-banner reveal-up">
+          <div class="gh-bio-avatar">
+            <i class="fab fa-github"></i>
+          </div>
+          <div class="gh-bio-content">
+            <div class="gh-bio-top">
+              <h3>Hi 👋, I'm <span class="gradient-text">Yash Gondkar</span></h3>
+              <a href="https://github.com/YashGondkar07" target="_blank" rel="noopener noreferrer"
+                class="gh-profile-link">
+                <i class="fab fa-github"></i> YashGondkar07
+              </a>
+            </div>
+            <p class="gh-bio-desc">A passionate <strong>Data Analytics Enthusiast</strong> &amp; <strong>Web
+                Developer</strong> from India 🇮🇳 — I turn data into insights and ideas into real-world applications 🚀
+            </p>
+            <div class="gh-bio-meta">
+              <span><i class="fas fa-envelope"></i> yashgondkar0707@gmail.com</span>
+              <span><i class="fas fa-map-marker-alt"></i> India</span>
+              <span><i class="fas fa-bolt"></i> Open to Collaborations</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Quick Info Cards -->
+        <div class="gh-info-grid reveal-up">
+          <div class="gh-info-card">
+            <div class="gh-info-icon"><i class="fas fa-rocket"></i></div>
+            <div>
+              <h4>Currently Working On</h4>
+              <p>Data Analytics &amp; Full Stack Web Development Projects</p>
+            </div>
+          </div>
+          <div class="gh-info-card">
+            <div class="gh-info-icon collab"><i class="fas fa-handshake"></i></div>
+            <div>
+              <h4>Looking to Collaborate</h4>
+              <p>AI-powered apps, Data Analytics &amp; Open Source Projects</p>
+            </div>
+          </div>
+          <div class="gh-info-card">
+            <div class="gh-info-icon ask"><i class="fas fa-comments"></i></div>
+            <div>
+              <h4>Ask Me About</h4>
+              <p>SAS, Data Analytics, Power BI, Tableau &amp; Web Development</p>
+            </div>
+          </div>
+          <div class="gh-info-card">
+            <div class="gh-info-icon help"><i class="fas fa-cloud"></i></div>
+            <div>
+              <h4>Looking for Help With</h4>
+              <p>Scaling AI applications &amp; Cloud Deployment</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Tech Stack Badges -->
+        <div class="gh-tech-section reveal-up">
+          <h3 class="gh-tech-title"><i class="fas fa-layer-group"></i> Tech Stack</h3>
+          <div class="gh-tech-badges">
+            <span class="gh-badge html"><i class="fab fa-html5"></i> HTML5</span>
+            <span class="gh-badge css"><i class="fab fa-css3-alt"></i> CSS3</span>
+            <span class="gh-badge python"><i class="fab fa-python"></i> Python</span>
+            <span class="gh-badge node"><i class="fab fa-node-js"></i> Node.js</span>
+            <span class="gh-badge php"><i class="fab fa-php"></i> PHP</span>
+            <span class="gh-badge c"><i class="fas fa-code"></i> C / C++</span>
+            <span class="gh-badge db"><i class="fas fa-database"></i> MySQL</span>
+            <span class="gh-badge mongo"><i class="fas fa-leaf"></i> MongoDB</span>
+            <span class="gh-badge cloud"><i class="fas fa-cloud"></i> Google Cloud</span>
+            <span class="gh-badge data"><i class="fas fa-chart-bar"></i> Power BI</span>
+            <span class="gh-badge data"><i class="fas fa-chart-line"></i> Tableau</span>
+            <span class="gh-badge data"><i class="fas fa-flask"></i> Matplotlib</span>
+            <span class="gh-badge data"><i class="fas fa-superscript"></i> NumPy</span>
+            <span class="gh-badge data"><i class="fas fa-atom"></i> SciPy</span>
+            <span class="gh-badge git"><i class="fab fa-git-alt"></i> Git</span>
+            <span class="gh-badge git"><i class="fab fa-github"></i> GitHub</span>
+          </div>
+        </div>
+
+        <!-- GitHub Stat Cards (images) -->
+        <div class="github-grid">
+          <div class="github-stat-card reveal-up">
+            <img
+              src="https://github-readme-stats.vercel.app/api?username=YashGondkar07&show_icons=true&theme=tokyonight&hide_border=true&bg_color=050816&title_color=7c3aed&icon_color=6366f1&text_color=c9d1d9&ring_color=7c3aed"
+              alt="Yash Gondkar GitHub Stats" loading="lazy"
+              onerror="this.parentElement.innerHTML='<div class=\'github-fallback\'><i class=\'fab fa-github\'></i><h3>500+</h3><p>Total Contributions</p></div>'" />
+          </div>
+          <div class="github-stat-card reveal-up">
+            <img
+              src="https://github-readme-stats.vercel.app/api/top-langs/?username=YashGondkar07&layout=compact&theme=tokyonight&hide_border=true&bg_color=050816&title_color=7c3aed&text_color=c9d1d9&langs_count=8"
+              alt="Yash Gondkar Most Used Languages" loading="lazy"
+              onerror="this.parentElement.innerHTML='<div class=\'github-fallback\'><i class=\'fas fa-code\'></i><h3>10+</h3><p>Languages Used</p></div>'" />
+          </div>
+          <div class="github-stat-card streak-card reveal-up">
+            <img
+              src="https://github-readme-streak-stats.herokuapp.com/?user=YashGondkar07&theme=tokyonight&hide_border=true&background=050816&ring=7c3aed&fire=6366f1&currStreakLabel=7c3aed&sideLabels=c9d1d9&dates=94a3b8"
+              alt="Yash Gondkar GitHub Streak" loading="lazy"
+              onerror="this.parentElement.innerHTML='<div class=\'github-fallback\'><i class=\'fas fa-fire\'></i><h3>Active</h3><p>Coding Streak</p></div>'" />
+          </div>
+        </div>
+
+        <!-- Activity Counter Bar -->
+        <div class="github-activity reveal-up">
+          <div class="gh-activity-label">
+            <i class="fab fa-github"></i>
+            <span>Live Activity Snapshot</span>
+            <a href="https://github.com/YashGondkar07" target="_blank" rel="noopener noreferrer"
+              class="gh-view-profile">
+              View Profile <i class="fas fa-arrow-right"></i>
+            </a>
+          </div>
+          <div class="activity-stats">
+            <div class="activity-item">
+              <div class="activity-icon"><i class="fas fa-code-commit"></i></div>
+              <div class="activity-info">
+                <span class="activity-number" data-target="500">0</span><span>+</span>
+                <span class="activity-label">Contributions</span>
+              </div>
+            </div>
+            <div class="activity-item">
+              <div class="activity-icon"><i class="fas fa-code-branch"></i></div>
+              <div class="activity-info">
+                <span class="activity-number" data-target="15">0</span><span>+</span>
+                <span class="activity-label">Repositories</span>
+              </div>
+            </div>
+            <div class="activity-item">
+              <div class="activity-icon"><i class="fas fa-star"></i></div>
+              <div class="activity-info">
+                <span class="activity-number" data-target="50">0</span><span>+</span>
+                <span class="activity-label">Stars Earned</span>
+              </div>
+            </div>
+            <div class="activity-item">
+              <div class="activity-icon"><i class="fas fa-users"></i></div>
+              <div class="activity-info">
+                <span class="activity-number" data-target="30">0</span><span>+</span>
+                <span class="activity-label">Followers</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Dev Quote Banner -->
+        <div class="gh-quote-card reveal-up">
+          <i class="fas fa-quote-left gh-quote-icon"></i>
+          <p class="gh-quote-text">I turn data into insights and ideas into real-world applications.</p>
+          <span class="gh-quote-author">— Yash Gondkar</span>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ===== CONTACT SECTION ===== -->
+    <section id="contact" class="section contact-section" aria-label="Contact">
+      <div class="container">
+        <div class="section-header reveal-up">
+          <span class="section-tag">Get In Touch</span>
+          <h2 class="section-title">Let's <span class="gradient-text">Connect</span></h2>
+          <p class="section-subtitle">Have an opportunity or just want to say hi? I'd love to hear from you!</p>
+        </div>
+        <div class="contact-grid">
+          <div class="contact-info reveal-left">
+            <h3>Let's build something <span class="gradient-text">amazing</span> together</h3>
+            <p>I'm currently open to new opportunities — whether it's a full-time position, internship, freelance
+              project, or collaboration. My inbox is always open!</p>
+            <div class="contact-details">
+              <a href="mailto:yash.gondkar@email.com" class="contact-detail-item" aria-label="Send email to Yash">
+                <div class="contact-icon"><i class="fas fa-envelope"></i></div>
+                <div>
+                  <strong>Email</strong>
+                  <span>yashgondkar0707@gmail.com</span>
+                </div>
+              </a>
+              <a href="tel:+919876543210" class="contact-detail-item" aria-label="Call Yash">
+                <div class="contact-icon"><i class="fas fa-phone"></i></div>
+                <div>
+                  <strong>Phone</strong>
+                  <span>+91 9405562019</span>
+                </div>
+              </a>
+              <a href="https://www.linkedin.com/in/yash-gondkar777/?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base_recent_activity_content_view%3BEPXYjjaVQI%2BPUeBwjDGr0Q%3D%3D"
+                target="_blank" rel="noopener noreferrer" class="contact-detail-item"
+                aria-label="Visit Yash's LinkedIn">
+                <div class="contact-icon"><i class="fab fa-linkedin-in"></i></div>
+                <div>
+                  <strong>LinkedIn</strong>
+                  <span>linkedin.com/in/yashgondkar</span>
+                </div>
+              </a>
+              <a href="https://github.com/YashGondkar07" target="_blank" rel="noopener noreferrer"
+                class="contact-detail-item" aria-label="Visit Yash's GitHub">
+                <div class="contact-icon"><i class="fab fa-github"></i></div>
+                <div>
+                  <strong>GitHub</strong>
+                  <span>github.com/YashGondkar07</span>
+                </div>
+              </a>
+            </div>
+            <div class="contact-availability">
+              <div class="availability-dot"></div>
+              <span>Currently available for opportunities</span>
+            </div>
+          </div>
+          <div class="contact-form-wrapper reveal-right">
+            <form class="contact-form" id="contact-form" novalidate aria-label="Contact form">
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="contact-name">Full Name *</label>
+                  <input type="text" id="contact-name" name="name" placeholder="Your full name" required
+                    autocomplete="name" />
+                  <span class="form-error" id="name-error"></span>
+                </div>
+                <div class="form-group">
+                  <label for="contact-email">Email Address *</label>
+                  <input type="email" id="contact-email" name="email" placeholder="your@email.com" required
+                    autocomplete="email" />
+                  <span class="form-error" id="email-error"></span>
+                </div>
+              </div>
+              <div class="form-group">
+                <label for="contact-subject">Subject *</label>
+                <input type="text" id="contact-subject" name="subject" placeholder="What's this about?" required />
+                <span class="form-error" id="subject-error"></span>
+              </div>
+              <div class="form-group">
+                <label for="contact-message">Message *</label>
+                <textarea id="contact-message" name="message" rows="5"
+                  placeholder="Tell me about your project or opportunity..." required></textarea>
+                <span class="form-error" id="message-error"></span>
+              </div>
+              <button type="submit" class="btn btn-whatsapp btn-full" id="submit-btn">
+                <span class="btn-text"><i class="fab fa-whatsapp"></i> Send via WhatsApp</span>
+                <span class="btn-loading" style="display:none;"><i class="fas fa-spinner fa-spin"></i> Opening
+                  WhatsApp...</span>
+              </button>
+              <div class="form-success" id="form-success" style="display:none;">
+                <i class="fab fa-whatsapp"></i>
+                <span>WhatsApp opened! Your message is pre-filled and ready to send. 🚀</span>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== CERTIFICATE MODAL (removed duplicate - kept below) ===== -->
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer" role="contentinfo">
+    <div class="footer-container">
+      <div class="footer-main">
+        <div class="footer-brand">
+          <a href="#hero" class="footer-logo">YG</a>
+          <p class="footer-tagline">Building scalable web applications and solving real-world problems through
+            technology.</p>
+          <div class="footer-socials">
+            <a href="https://github.com/YashGondkar07" target="_blank" rel="noopener noreferrer" class="footer-social"
+              aria-label="GitHub"><i class="fab fa-github"></i></a>
+            <a href="https://www.linkedin.com/in/yash-gondkar777" target="_blank" rel="noopener noreferrer"
+              class="footer-social" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+            <a href="https://twitter.com/yashgondkar" target="_blank" rel="noopener noreferrer" class="footer-social"
+              aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+            <a href="mailto:yashgondkar0707@gmail.com" class="footer-social" aria-label="Email"><i
+                class="fas fa-envelope"></i></a>
+          </div>
+        </div>
+        <div class="footer-nav">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#experience">Experience</a></li>
+          </ul>
+        </div>
+        <div class="footer-nav">
+          <h4>More</h4>
+          <ul>
+            <li><a href="#achievements">Achievements</a></li>
+            <li><a href="#github-stats">GitHub</a></li>
+            <li><a href="#testimonials">Testimonials</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-nav">
+          <h4>Connect</h4>
+          <ul>
+            <li><a href="https://github.com/YashGondkar07" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+            <li><a href="https://www.linkedin.com/in/yash-gondkar777" target="_blank"
+                rel="noopener noreferrer">LinkedIn</a>
+            </li>
+            <li><a href="Yash Resume (4).pdf" download>Resume</a></li>
+            <li><a href="mailto:yash.gondkar0707@email.com">Email Me</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; <span id="footer-year"></span> Yash Gondkar. All rights reserved. Crafted with <i class="fas fa-heart"
+            style="color:#e879f9;"></i> and a lot of <i class="fas fa-coffee" style="color:#f59e0b;"></i></p>
+        <p class="footer-built">Built with HTML, CSS & JavaScript</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to Top Button -->
+  <button id="back-to-top" class="back-to-top" aria-label="Back to top" title="Back to top">
+    <i class="fas fa-arrow-up"></i>
+  </button>
+
+  <!-- ===== CERTIFICATE MODAL ===== -->
+  <div id="cert-modal" class="cert-modal" role="dialog" aria-modal="true" aria-labelledby="cert-modal-title"
+    aria-hidden="true">
+    <div id="cert-modal-overlay" class="cert-modal-overlay"></div>
+    <div class="cert-modal-container">
+      <button id="cert-modal-close" class="cert-modal-close" aria-label="Close certificate">
+        <i class="fas fa-times"></i>
+      </button>
+      <div class="cert-modal-header">
+        <div id="cert-modal-icon" class="cert-modal-icon"><i class="fas fa-certificate"></i></div>
+        <div class="cert-modal-meta">
+          <h3 id="cert-modal-title" class="cert-modal-title">Certificate</h3>
+          <p id="cert-modal-issuer" class="cert-modal-issuer"></p>
+          <span id="cert-modal-year" class="cert-modal-year"></span>
+        </div>
+      </div>
+      <div class="cert-modal-body">
+        <div id="cert-img-wrapper" class="cert-img-wrapper">
+          <img id="cert-modal-img" src="" alt="Certificate" class="cert-modal-img" />
+        </div>
+        <div id="cert-placeholder" class="cert-placeholder" style="display:none;">
+          <i class="fas fa-certificate"></i>
+          <p id="cert-ph-title"></p>
+          <small id="cert-ph-issuer"></small>
+          <span id="cert-ph-year"></span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
